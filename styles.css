@@ -1,0 +1,109 @@
+:root {
+  --blue-600: #2563eb;
+  --blue-700: #1d4ed8;
+  --border: rgba(0,0,0,0.1);
+  --radius: 0.625rem;
+  --foreground: #111;
+  --background: #f8f9fa;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: var(--background);
+  color: var(--foreground);
+  margin: 0;
+}
+
+.header {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  padding: 1rem;
+}
+
+.logo h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.nav-desktop a {
+  margin-left: 1rem;
+  color: var(--foreground);
+  text-decoration: none;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.register {
+  padding: 4rem 0;
+}
+
+.register-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.register-card {
+  flex: 1;
+  max-width: 400px;
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 2rem;
+}
+
+.card-header {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.form-input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.btn-submit {
+  width: 100%;
+  background: var(--blue-600);
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn-submit:hover {
+  background: var(--blue-700);
+}
+
+.error-message {
+  color: red;
+  font-size: 0.9rem;
+}
+
+#registerResult, #loginResult {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #f9f9f9;
+  font-size: 0.95rem;
+  color: #333;
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ModernSite - Cadastro e Login</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container">
+      <div class="header-content">
+        <div class="logo">
+          <h1>ModernSite</h1>
+        </div>
+        <nav class="nav-desktop">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#about" class="nav-link">Sobre</a>
+          <a href="#register" class="nav-link">Registrar</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Register + Login -->
+    <section class="register" id="register">
+      <div class="container">
+        <div class="section-header">
+          <h2>Cadastre-se ou Faça Login</h2>
+          <p>Gerencie sua conta facilmente</p>
+        </div>
+
+        <div class="register-container">
+          <!-- Cadastro -->
+          <div class="register-card">
+            <div class="card-header">
+              <h3>Criar Conta</h3>
+              <p>Preencha os dados abaixo para se cadastrar</p>
+            </div>
+            <form id="registerForm" class="register-form">
+              <div class="form-group">
+                <label for="name" class="form-label">Nome</label>
+                <input type="text" id="name" name="name" class="form-input" required>
+                <div class="error-message" id="nameError"></div>
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">E-mail</label>
+                <input type="email" id="email" name="email" class="form-input" required>
+                <div class="error-message" id="emailError"></div>
+              </div>
+              <div class="form-group">
+                <label for="phone" class="form-label">Telefone</label>
+                <input type="tel" id="phone" name="phone" class="form-input" required>
+                <div class="error-message" id="phoneError"></div>
+              </div>
+              <div class="form-group">
+                <label for="password" class="form-label">Senha</label>
+                <input type="password" id="password" name="password" class="form-input" minlength="6" required>
+                <div class="error-message" id="passwordError"></div>
+              </div>
+              <div class="form-group">
+                <label for="confirmPassword" class="form-label">Confirmar Senha</label>
+                <input type="password" id="confirmPassword" name="confirmPassword" class="form-input" minlength="6" required>
+                <div class="error-message" id="confirmPasswordError"></div>
+              </div>
+              <button type="submit" class="btn btn-submit" id="submitBtn">Criar conta</button>
+            </form>
+            <div id="registerResult"></div>
+          </div>
+
+          <!-- Login -->
+          <div class="register-card">
+            <div class="card-header">
+              <h3>Login</h3>
+              <p>Entre com seus dados</p>
+            </div>
+            <form id="loginForm" class="register-form">
+              <div class="form-group">
+                <label for="loginEmail" class="form-label">E-mail</label>
+                <input type="email" id="loginEmail" name="loginEmail" class="form-input" required>
+                <div class="error-message" id="loginEmailError"></div>
+              </div>
+              <div class="form-group">
+                <label for="loginPassword" class="form-label">Senha</label>
+                <input type="password" id="loginPassword" name="loginPassword" class="form-input" minlength="6" required>
+                <div class="error-message" id="loginPasswordError"></div>
+              </div>
+              <button type="submit" class="btn btn-submit">Logar</button>
+            </form>
+            <div id="loginResult"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
